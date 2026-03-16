@@ -1,0 +1,1001 @@
+/*
+Theme Name: growmodo-theme
+Author: Matan
+Version: 1.0
+Description: Starter theme for Growmodo WordPress assessment
+*/
+
+html, body{
+margin:0;
+padding:0;
+background:#0b0b0b;
+}
+
+body{
+font-family:'Urbanist', sans-serif;
+margin:0;
+padding:0;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+}
+
+.site-header{
+background:#111;
+color:#fff;
+padding:20px 0;
+}
+
+.nav a{
+color:white !important;
+margin-right:20px;
+text-decoration:none;
+}
+
+.hero{
+padding:100px 0;
+text-align:center;
+background:#f5f5f5;
+}
+
+.services{
+padding:80px 0;
+}
+
+.service-grid{
+display:flex;
+gap:30px;
+}
+
+.service-card{
+flex:1;
+padding:20px;
+border:1px solid #ddd;
+}
+
+.blog{
+padding:0px 0;
+}
+
+@media(max-width:768px){
+
+.service-grid{
+flex-direction:column;
+}
+
+}
+
+/* HEADER */
+
+.header-top{
+background-color: #111;
+color:#fff;
+text-align:center;
+padding:0px 0;
+font-size:14px;
+}
+
+.header-bottom{
+background:#110;
+border-bottom:1px solid #eee;
+margin-bottom: -30px;
+color: #fff;
+}
+
+.header-grid{
+display:grid;
+grid-template-columns:1fr 2fr 1fr;
+align-items:center;
+width:90%;
+max-width:1200px;
+margin:auto;
+padding:20px 0;
+
+}
+
+/* LOGO */
+
+.header-logo img{
+background-image:url("assets/images/Group1.png");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+}
+
+/* MENU */
+
+.header-menu{
+text-align:center;
+}
+
+.header-menu a{
+margin:0 15px;
+text-decoration:none;
+color:#fff;
+font-weight:500;
+}
+
+/* BUTTON */
+
+.header-button{
+text-align:right;
+}
+
+.btn{
+background:#000;
+color:#fff;
+padding:10px 20px;
+text-decoration:none;
+border-radius:4px;
+}
+
+/* TWO COLUMN SECTION */
+
+.two-col-section{
+width:100%;
+}
+
+.two-col-grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+position:relative;
+width:100%;
+gap:0;
+}
+
+.col-left,
+.col-right{
+min-height:600px;
+padding:60px;
+}
+
+/* warna hanya contoh */
+
+/* kolom kiri layout */
+
+.col-left{
+display:flex;
+flex-direction:column;
+gap:50px;
+background-color:rgb(8, 5, 5);
+color: #fff;
+font-size: 40px;
+}
+
+.paragraph{
+    font-size: 15px;
+    display:flex;
+flex-direction:column;
+margin-top: -50px;
+}
+/* buttons */
+
+.left-buttons{
+display:flex;
+gap:15px;
+font-size: 15px;
+}
+
+/* button utama */
+.btn-primary{
+background:#000;
+color:white;
+border: #ff4a4a solid 0.5px;
+}
+
+/* button kedua */
+.btn-secondary{
+background:#c829a0;
+color:#fff;
+border: 1px solid #ff4a4a;
+}
+
+.btn-outline{
+background:transparent;
+border:2px solid #ff4a4a;
+color:#ff4a4a;
+}
+
+/* 3 boxes */
+
+.left-boxes{
+display:flex;
+gap:20px;
+}
+
+.info-box{
+flex:1;
+background:#0b0b0b;
+padding:20px;
+border:0.01px solid #ff4b4b;
+text-align:left;
+}
+
+/* judul besar */
+
+.info-box h3{
+font-size:28px;
+margin:0;
+color:#fff;
+}
+
+/* teks kecil */
+
+.info-box p{
+font-size:14px;
+margin-top:5px;
+color:#fff;
+}
+
+.col-right{
+background-image:url("assets/images/Container.png");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+}
+
+/* circle tengah */
+
+.center-circle{
+width:140px;
+height:140px;
+background-image:url("assets/images/SubContainer.png");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+border-radius:50%;
+position:absolute;
+left:50%;
+top:50%;
+transform:translate(-50%,-50%);
+z-index:2;
+}
+
+/* container utama */
+
+.feature-container{
+border:10px solid #111;
+padding:40px;
+background-color: black;
+}
+
+/* 4 kolom */
+
+.feature-grid{
+display:flex;
+gap:20px;
+color: #070707;
+}
+
+/* setiap box */
+
+.feature-box{
+flex:1;
+text-align:center;
+position:relative;
+padding:30px 20px;
+border:1px solid #eee;
+color: #070707;
+background-color: #0b0b0b;
+}
+
+/* image */
+
+.feature-box img{
+max-width:60px;
+margin-bottom:15px;
+}
+
+/* teks */
+
+.feature-box p{
+font-size:16px;
+color:#fff;
+}
+
+/* panah pojok kanan atas */
+
+.box-arrow{
+position:absolute;
+top:10px;
+right:10px;
+font-size:18px;
+transform:rotate(-45deg);
+}
+
+.feature-box img{
+width:60px;
+height:auto;
+margin-bottom:15px;
+}
+
+/* FEATURED SECTION */
+
+.featured{
+background:#0e0e0e;
+color:white;
+padding:80px 0;
+}
+
+/* header */
+
+.featured-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:50px;
+}
+
+.featured-text h2{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.featured-text p{
+color:#aaa;
+max-width:600px;
+}
+
+/* button kanan */
+
+.btn-outline-dark{
+border:1px solid #333;
+padding:12px 20px;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+/* grid property */
+
+.property-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+/* card */
+
+.property-card{
+background:#111;
+border:1px solid #222;
+border-radius:14px;
+padding:20px;
+}
+
+.property-card img{
+width:100%;
+border-radius:10px;
+margin-bottom:20px;
+}
+
+/* title */
+
+.property-card h3{
+font-size:20px;
+margin-bottom:10px;
+}
+
+/* description */
+
+.property-desc{
+color:#aaa;
+font-size:14px;
+margin-bottom:20px;
+}
+
+.property-desc a{
+color:white;
+}
+
+/* features badges */
+
+.property-features{
+display:flex;
+gap:10px;
+margin-bottom:20px;
+}
+
+.property-features span{
+border:1px solid #333;
+padding:6px 12px;
+border-radius:20px;
+font-size:13px;
+}
+
+/* footer */
+
+.property-footer{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.price p{
+font-size:12px;
+color:#aaa;
+}
+
+.price h4{
+margin:0;
+}
+
+/* purple button */
+
+.btn-purple{
+background:linear-gradient(90deg,#7b4dff,#b26bff);
+padding:12px 20px;
+border-radius:8px;
+color:white;
+text-decoration:none;
+font-size:14px;
+}
+
+.container{
+width:90%;
+max-width:1100px;
+margin:auto;
+}
+
+/* PAGINATION */
+
+.featured-pagination{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:-40px;
+}
+
+/* jumlah kiri */
+
+.pagination-count{
+color:#aaa;
+font-size:14px;
+}
+
+/* arrow kanan */
+
+.pagination-arrows{
+display:flex;
+gap:10px;
+}
+
+/* tombol */
+
+.arrow-btn{
+width:40px;
+height:40px;
+border-radius:50%;
+border:1px solid #333;
+background:#111;
+color:white;
+font-size:16px;
+cursor:pointer;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.arrow-btn:hover{
+background:#222;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+padding:80px 0;
+background:#0b0b0b;
+color:white;
+}
+
+.testimonial-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:50px;
+}
+
+.testimonial-title h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.testimonial-title p{
+color:#aaa;
+max-width:600px;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.testimonial-card{
+border:1px solid #222;
+border-radius:10px;
+padding:30px;
+background:#0f0f0f;
+}
+
+.stars{
+margin-bottom:15px;
+}
+
+.star{
+color:#ffd700;
+margin-right:5px;
+font-size:18px;
+}
+
+.testimonial-heading{
+margin-bottom:10px;
+font-size:20px;
+}
+
+.testimonial-text{
+color:#bbb;
+margin-bottom:25px;
+line-height:1.6;
+}
+
+.testimonial-author{
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.author-img img{
+width:40px;
+height:40px;
+border-radius:50%;
+}
+
+.author-info span{
+display:block;
+font-size:13px;
+color:#888;
+}
+
+/* PAGINATION */
+
+.testimonial-pagination{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:30px;
+border-top:1px solid #222;
+padding-top:20px;
+}
+
+.page-count{
+color:#aaa;
+}
+
+.arrow-nav{
+display:flex;
+gap:10px;
+}
+
+.arrow-btn{
+width:40px;
+height:40px;
+border-radius:50%;
+border:1px solid #333;
+background:#111;
+color:white;
+cursor:pointer;
+}
+
+/* FAQ SECTION */
+
+.faq-section{
+padding:80px 0;
+background:#0b0b0b;
+color:white;
+}
+
+.faq-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:50px;
+}
+
+.faq-title h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.faq-title p{
+color:#aaa;
+max-width:650px;
+}
+
+.faq-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+}
+
+.faq-card{
+border:1px solid #222;
+border-radius:10px;
+padding:30px;
+background:#0f0f0f;
+}
+
+.faq-card h3{
+font-size:18px;
+margin-bottom:15px;
+}
+
+.faq-card p{
+color:#bbb;
+margin-bottom:20px;
+}
+
+.faq-read{
+display:inline-block;
+padding:10px 18px;
+border:1px solid #333;
+border-radius:8px;
+cursor:pointer;
+}
+
+/* PAGINATION */
+
+.faq-pagination{
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-top:30px;
+border-top:1px solid #222;
+padding-top:20px;
+}
+
+.faq-count{
+color:#aaa;
+}
+
+.faq-arrows{
+display:flex;
+gap:10px;
+}
+
+.arrow-btn{
+width:40px;
+height:40px;
+border-radius:50%;
+border:1px solid #333;
+background:#111;
+color:white;
+cursor:pointer;
+}
+
+
+/* CTA SECTION */
+
+.cta-section{
+background:#0b0b0b;
+padding:100px 0;
+border-top:1px solid #111;
+}
+
+.cta-grid{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.cta-text h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.cta-text p{
+color:#aaa;
+max-width:600px;
+}
+
+.btn-purple{
+background:linear-gradient(90deg,#7c3aed,#9333ea);
+color:white;
+padding:14px 28px;
+border-radius:8px;
+text-decoration:none;
+}
+
+.btn-outline{
+color:#fff;
+border:1px solid #333;
+padding:10px 20px;
+border-radius:8px;
+text-decoration:none;
+background:transparent;
+}
+
+.site-footer{
+background:#0b0b0b;
+color:#aaa;
+padding:80px 0 30px;
+}
+
+.footer-container{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+gap:60px;
+}
+
+.footer-left{
+width:280px;
+}
+
+.footer-logo{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:22px;
+color:#fff;
+margin-bottom:25px;
+}
+
+.footer-logo img{
+width:32px;
+}
+
+.footer-subscribe{
+display:flex;
+border:1px solid #222;
+border-radius:10px;
+overflow:hidden;
+}
+
+.footer-subscribe input{
+flex:1;
+background:none;
+border:none;
+padding:12px;
+color:#fff;
+}
+
+.footer-subscribe button{
+background:none;
+border:none;
+padding:12px;
+color:#fff;
+cursor:pointer;
+}
+
+/* MENU */
+
+.footer-menus{
+flex:1;
+display:flex;
+justify-content:space-between;
+}
+
+.footer-col{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.footer-col h4{
+color:#fff;
+margin-bottom:10px;
+font-size:16px;
+}
+
+.footer-col a{
+text-decoration:none;
+color:#aaa;
+font-size:14px;
+}
+
+.footer-col a:hover{
+color:#fff;
+}
+
+
+/* BOTTOM */
+
+.footer-bottom{
+max-width:1200px;
+margin:auto;
+margin-top:60px;
+padding-top:30px;
+border-top:1px solid #222;
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.footer-copy{
+display:flex;
+gap:20px;
+font-size:14px;
+}
+
+.footer-copy a{
+color:#aaa;
+text-decoration:none;
+}
+
+.footer-social{
+display:flex;
+gap:15px;
+}
+
+.footer-social a{
+width:40px;
+height:40px;
+border-radius:50%;
+background:#111;
+display:flex;
+align-items:center;
+justify-content:center;
+color:#fff;
+font-size:14px;
+}
+
+/* =========================
+MOBILE RESPONSIVE
+========================= */
+
+@media (max-width:768px){
+
+.container{
+width:92%;
+}
+
+/* HEADER */
+
+.header-grid{
+grid-template-columns:1fr;
+gap:20px;
+text-align:center;
+}
+
+.header-menu{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+}
+
+.header-button{
+text-align:center;
+}
+
+
+/* HERO TWO COLUMN */
+
+.two-col-grid{
+grid-template-columns:1fr;
+}
+
+.col-left,
+.col-right{
+padding:40px 20px;
+min-height:auto;
+}
+
+.col-left{
+font-size:28px;
+}
+
+.paragraph{
+margin-top:0;
+}
+
+.left-buttons{
+flex-direction:column;
+align-items:flex-start;
+}
+
+.left-boxes{
+flex-direction:column;
+}
+
+
+/* CENTER CIRCLE */
+
+.center-circle{
+display:none;
+}
+
+
+/* FEATURE BOX */
+
+.feature-grid{
+flex-direction:column;
+}
+
+.feature-container{
+padding:20px;
+}
+
+
+/* FEATURED PROPERTIES */
+
+.featured-header{
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+
+.property-grid{
+grid-template-columns:1fr;
+}
+
+
+/* TESTIMONIALS */
+
+.testimonial-header{
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+
+.testimonial-grid{
+grid-template-columns:1fr;
+}
+
+
+/* FAQ */
+
+.faq-header{
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+
+.faq-grid{
+grid-template-columns:1fr;
+}
+
+
+/* CTA */
+
+.cta-grid{
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+
+.cta-text h2{
+font-size:28px;
+}
+
+
+/* FOOTER */
+
+.footer-container{
+flex-direction:column;
+gap:40px;
+}
+
+.footer-menus{
+flex-direction:column;
+gap:30px;
+}
+
+.footer-bottom{
+flex-direction:column;
+gap:20px;
+text-align:center;
+}
+
+.footer-copy{
+flex-direction:column;
+gap:5px;
+}
+
+}
